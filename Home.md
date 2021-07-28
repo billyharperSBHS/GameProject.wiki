@@ -10,9 +10,18 @@ LOSING is when you LOSE by CRASHING INTO OBJECTS AT MACH V
 ## What Keys are used to play? ##
 
 = Space BAR
+= maybe might find other keys, not sure
 
 ## What variables, constants and functions will be required ##
 
-= add details to the functions
+events - running keypressed functions
+
+functions- a constant forever loop
+
+playerMove functions
+
+makeEnemy/Obstacle
+
+DrawEnemy/Player
 
 ## eg var playerXpos = num ## 
