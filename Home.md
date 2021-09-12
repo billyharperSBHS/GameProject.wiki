@@ -1,6 +1,7 @@
 ## What is the game? ## 
 
 = runner/platformer
+= scratch that, definitely an endless... (that means it doesn't stop) run
 
 ## How do you win/lose? ## 
 
