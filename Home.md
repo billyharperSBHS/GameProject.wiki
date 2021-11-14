@@ -5,7 +5,8 @@
 
 ## How do you win/lose? ## 
 
-= you don't win. It's... endless.....
+= you don't win. It's... endless..... it doesn't stop... it will never stop... _save him_
+
 LOSING is when you LOSE by CRASHING INTO OBJECTS AT MACH V
 
 ## What Keys are used to play? ##
